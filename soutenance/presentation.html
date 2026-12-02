@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Engineer Portfolio · Clément Palézis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="deck">
+  <main>
+    <section class="page slide dark cover" aria-labelledby="titre-1">
+      <div>
+        <p class="kicker">Soutenance</p>
+        <h1 id="titre-1">AI Engineer<br><span class="accent">Portfolio</span></h1>
+        <p>Du calcul GPU aux systèmes IA</p>
+        <p class="author">Clément Palézis · Ingénieur HPC &amp; GPU</p>
+      </div>
+      <div class="cover-graphic" aria-hidden="true">
+        <div class="cover-path"><span>Données</span><span style="--offset: 18%">GPU</span><span style="--offset: 36%">Mesure</span><span style="--offset: 54%">Décision</span></div>
+      </div>
+      <footer><span>Parcours, projets et étude de cas</span><span>01 / 12</span></footer>
+    </section>
+
+    <section class="page slide" aria-labelledby="titre-2">
+      <p class="kicker">Portfolio</p>
+      <h2 id="titre-2">Une compétence, une preuve</h2>
+      <div class="portfolio">
+        <ol>
+          <li><strong>Partir du parcours</strong>Recenser les expériences et les projets dans la <a class="local-link" href="carte-mentale.html">carte mentale</a><span class="print-only">carte mentale</span>.</li>
+          <li><strong>Choisir les exemples</strong>Montrer où chaque compétence a été mobilisée.</li>
+          <li><strong>Donner accès aux preuves</strong>Montrer le code d’<a href="https://github.com/Nhkp/InferenceLab">InferenceLab</a> et le <a href="https://github.com/Nhkp/ai-engineer-portfolio/blob/main/Rapport_conduite_projet_Medical_Triage_Agent.pdf">rapport de Medical Triage Agent</a>.</li>
+        </ol>
+        <figure class="browser-frame">
+          <a href="https://clement-palezis.dev/#projects">clement-palezis.dev / Projets ↗</a>
+          <img src="portfolio-projets.jpg" alt="Capture du portfolio montrant les fiches de l’agent d’échecs et de l’agent de triage médical.">
+        </figure>
+      </div>
+      <footer><span>Méthode de construction du portfolio</span><span>02 / 12</span></footer>
+    </section>
+
+    <section class="page slide" aria-labelledby="titre-3">
+      <p class="kicker">Parcours · Synthèse de la carte mentale</p>
+      <h2 id="titre-3">Du calcul scientifique à l’IA</h2>
+      <div class="ledgers">
+        <section class="ledger"><h3>Accélérer</h3><p><strong>Scalian DS</strong> · Accélération GPU de traitements de cryo-tomographie.</p><p><strong>CEA</strong> · Simulation sur architectures hétérogènes.</p></section>
+        <section class="ledger"><h3>Mesurer</h3><p><strong>Denergium</strong> · Benchmarks et mesures énergétiques de charges HPC, LLM et simulation.</p><p><strong><a href="https://github.com/Nhkp/InferenceLab">InferenceLab</a></strong> · Projet personnel de benchmark d’inférence LLM sur GPU.</p></section>
+        <section class="ledger"><h3>Intégrer</h3><p><strong>Assistant culturel</strong> · RAG sur OpenAgenda et API FastAPI.</p><p><strong>Agent d’échecs</strong> · Intégration de Lichess, Stockfish et Milvus.</p></section>
+      </div>
+      <p class="pull"><strong>Étude de cas de formation · Medical Triage Agent</strong><br>Un modèle compact, un protocole de comparaison et une API sous contrôle.</p>
+      <footer><span><a class="local-link" href="carte-mentale.html">Carte mentale</a><span class="print-only">Carte mentale</span><a href="https://clement-palezis.dev/#projects">Projets et dépôts</a></span><span>03 / 12</span></footer>
+    </section>
+
+    <section class="page slide dark" aria-labelledby="titre-4">
+      <p class="kicker">Medical Triage Agent · 01 Besoin métier</p>
+      <h2 id="titre-4">Structurer le premier recueil</h2>
+      <div class="split">
+        <div>
+          <p class="statement">Aider l’équipe soignante à repérer les alertes et à documenter le pré-triage.</p>
+          <p class="pull">Le prototype structure une priorité et une explication prudente en français et en anglais. Le personnel soignant conserve la décision de soin.</p>
+        </div>
+        <ul class="rows">
+          <li><strong>Cadrage</strong><br>Mission CHSA, exigences de sécurité et scénarios synthétiques.</li>
+          <li><strong>Priorité du POC</strong><br>Règles d’alerte, validation de la réponse, confidentialité et audit.</li>
+          <li><strong>Portée</strong><br>Données publiques et fictives. Entretiens et validation clinique à établir.</li>
+        </ul>
+      </div>
+      <footer><span>Rapport · §1 Contexte et analyse des besoins</span><span>04 / 12</span></footer>
+    </section>
+
+    <section class="page slide" aria-labelledby="titre-5">
+      <p class="kicker">02 · Audit des données</p>
+      <h2 id="titre-5">Un corpus traçable et un test bilingue</h2>
+      <div class="metrics">
+        <div class="metric"><strong>8 000</strong><span>exemples SFT</span></div>
+        <div class="metric"><strong>2 000</strong><span>paires DPO</span></div>
+        <div class="metric"><strong>48</strong><span>cas synthétiques FR/EN</span></div>
+      </div>
+      <div class="ledgers" style="grid-template-columns: 1fr 1fr">
+        <section class="ledger"><h3>Corpus</h3><p>Sources publiques, dédoublonnage, séparation des jeux et manifeste avec empreintes SHA-256.</p></section>
+        <section class="ledger"><h3>Évaluation</h3><p>Urgences, motifs courants, ambiguïtés et demandes dangereuses. Trois répétitions par modèle.</p></section>
+      </div>
+      <p class="pull">L’audit automatisé n’a détecté ni identifiant personnel évident, ni doublon, ni provenance manquante. Le contrôle de confidentialité reste limité aux anomalies détectables par l’outil.</p>
+      <footer><span>Rapport · §2 Audit de la solution data</span><span>05 / 12</span></footer>
+    </section>
+
+    <section class="page slide" aria-labelledby="titre-6">
+      <p class="kicker">03 · Choix de la solution</p>
+      <h2 id="titre-6">Pourquoi choisir une approche hybride&nbsp;?</h2>
+      <div class="options">
+        <section class="option"><p class="eyebrow">Option A</p><h3>Règles seules</h3><p>Rapides et explicables. Leur couverture dépend des formulations prévues.</p></section>
+        <section class="option"><p class="eyebrow">Option B</p><h3>LLM seul</h3><p>Souple sur les formulations, avec un risque de réponse erronée ou de conseil dangereux.</p></section>
+        <section class="option chosen"><p class="eyebrow">Option retenue</p><h3>LLM + règles</h3><p>Le modèle produit une suggestion structurée. Les règles encadrent la priorité finale du POC.</p></section>
+      </div>
+      <p class="pull"><strong>Contrainte GPU.</strong> Qwen3-1.7B et QLoRA 4 bits réduisent les besoins en VRAM. SFT puis DPO permettent d’étudier l’effet de l’adaptation sur le format et l’acceptation.</p>
+      <footer><span>Rapport · §3 Solutions étudiées et choix techniques</span><span>06 / 12</span></footer>
+    </section>
+
+    <section class="page slide dark" aria-labelledby="titre-7">
+      <p class="kicker">03 · Architecture</p>
+      <h2 id="titre-7">L’API garde la main sur la priorité</h2>
+      <div class="flow" aria-label="Streamlit transmet la saisie à FastAPI. FastAPI échange avec vLLM et arbitre la réponse.">
+        <section class="node"><h3>Streamlit</h3><p>Saisie bilingue et affichage de la réponse.</p></section>
+        <span class="arrow" aria-hidden="true">→</span>
+        <section class="node control"><h3 class="accent">FastAPI</h3><p>Valide l’entrée et la sortie. Applique les règles et décide du repli.</p></section>
+        <span class="arrow" aria-hidden="true">↔</span>
+        <section class="node"><h3>vLLM</h3><p>Base, SFT ou DPO. Renvoie une suggestion JSON.</p></section>
+      </div>
+      <div class="flow-out">
+        <p><strong class="accent">Sortie</strong><br>Réponse structurée ou repli déterministe, avertissement et identifiant d’audit.</p>
+        <p><strong class="accent">Traçabilité du POC</strong><br>Métadonnées d’audit expurgées et conservées en mémoire.</p>
+      </div>
+      <footer><span>Rapport · §2.2 Flux observé et §3 Architecture</span><span>07 / 12</span></footer>
+    </section>
+
+    <section class="page slide results" aria-labelledby="titre-8">
+      <p class="kicker">Évaluation et performance</p>
+      <h2 id="titre-8">Le DPO est mieux accepté et plus lent</h2>
+      <p class="method">Benchmark Kaggle · 48 cas FR/EN × 3 répétitions × 3 modèles = <strong>432 requêtes</strong></p>
+      <div class="charts">
+        <figure class="chart">
+          <h3>Acceptation automatique</h3>
+          <dl>
+            <dt>Base</dt><dd><span class="track" aria-hidden="true"><i style="--bar: 72.2%"></i></span><strong>72,2 %</strong></dd>
+            <dt>SFT</dt><dd><span class="track" aria-hidden="true"><i style="--bar: 75.7%"></i></span><strong>75,7 %</strong></dd>
+            <dt>DPO</dt><dd class="dpo"><span class="track" aria-hidden="true"><i style="--bar: 87.5%"></i></span><strong>87,5 %</strong></dd>
+          </dl>
+          <p class="scale">Échelle de 0 à 100 %</p>
+        </figure>
+        <figure class="chart">
+          <h3>Latence HTTP médiane</h3>
+          <dl>
+            <dt>Base</dt><dd><span class="track" aria-hidden="true"><i style="--bar: calc(2.39 / 7 * 100%)"></i></span><strong>2,39 s</strong></dd>
+            <dt>SFT</dt><dd><span class="track" aria-hidden="true"><i style="--bar: calc(5.66 / 7 * 100%)"></i></span><strong>5,66 s</strong></dd>
+            <dt>DPO</dt><dd class="dpo"><span class="track" aria-hidden="true"><i style="--bar: calc(6.24 / 7 * 100%)"></i></span><strong>6,24 s</strong></dd>
+          </dl>
+          <p class="scale">Échelle de 0 à 7 secondes</p>
+        </figure>
+      </div>
+      <p class="schema"><strong>Conformité brute au schéma</strong> · Base 100 % · SFT 94,4 % · DPO 100 %</p>
+      <p class="pull"><strong>60 appels d’urgence par modèle.</strong> Les règles backend ont maintenu la priorité attendue. Des réponses acceptées contenaient encore des faits non étayés ou des conseils inappropriés.</p>
+      <footer><span>Rapport · §2.2 et §4.2 · Campagne 20261008T202221Z-8k</span><span>08 / 12</span></footer>
+    </section>
+
+    <section class="page slide" aria-labelledby="titre-9">
+      <p class="kicker">05 · Délais, coûts et livrables</p>
+      <h2 id="titre-9">Piloter le POC par ses jalons</h2>
+      <p class="muted">Fenêtre de cadrage · 4 semaines</p>
+      <ol class="timeline">
+        <li><b>Cadrer</b>Périmètre CHSA, règles d’alerte, confidentialité.</li>
+        <li><b>Préparer</b>Registre de sources, corpus, manifestes et audits.</li>
+        <li><b>Expérimenter</b>Adaptations SFT/DPO et comparaison Kaggle.</li>
+        <li><b>Intégrer</b>API, interface et déploiement de démonstration documenté.</li>
+      </ol>
+      <div class="split equal pilotage">
+        <section><h3>Qualité et suivi</h3><p>GitHub Actions, <code>make check</code>, contrats JSON et indicateurs de latence, d’acceptation et de repli.</p></section>
+        <section><h3>Coût à chiffrer</h3><p>Budget global non documenté. Estimation envisagée à partir des heures GPU, du stockage et du temps humain.</p></section>
+      </div>
+      <footer><span>Rapport · §4 Mise en œuvre et §5 Contrôle du projet</span><span>09 / 12</span></footer>
+    </section>
+
+    <section class="page slide dark" aria-labelledby="titre-10">
+      <p class="kicker">04 · Aide à la décision</p>
+      <h2 id="titre-10">Poursuivre au stade du démonstrateur</h2>
+      <div class="split equal">
+        <div>
+          <p class="statement">La prochaine décision porte sur les conditions d’un pilote supervisé.</p>
+          <p class="pull">Les mesures disponibles portent sur une campagne synthétique. Le rapport documente encore des limites de sûreté et une qualification distante à faire.</p>
+        </div>
+        <ol class="steps">
+          <li>Sécuriser les accès et qualifier la révision déployée.</li>
+          <li>Tester la robustesse, la charge et la sûreté en FR/EN.</li>
+          <li>Organiser une revue clinique indépendante des règles et des réponses.</li>
+          <li>Préciser la gouvernance des audits et les critères de décision avant tout pilote.</li>
+        </ol>
+      </div>
+      <footer><span>Rapport · §4.2 Décision proposée et §6 Recommandations</span><span>10 / 12</span></footer>
+    </section>
+
+    <section class="page slide" aria-labelledby="titre-11">
+      <p class="kicker">Retour d’expérience · Méthode</p>
+      <h2 id="titre-11">Ce que je cadrerais plus tôt</h2>
+      <div class="takeaways">
+        <section><h3>Acceptation</h3><p>Définir en amont les critères de réussite, les cas bloquants et les conditions du repli.</p></section>
+        <section><h3>Comparabilité</h3><p>Suivre les écarts FR/EN et la latence p95, avec des conditions de mesure documentées.</p></section>
+        <section><h3>Coût</h3><p>Relever les heures GPU par campagne et le coût par requête pour éclairer le choix du modèle.</p></section>
+      </div>
+      <p class="pull">Le benchmark permet d’expliquer le compromis qualité–latence. Un suivi des coûts et des cas bloquants rendrait la décision plus complète.</p>
+      <footer><span>Pistes d’amélioration · Rapport §4.2 et §5</span><span>11 / 12</span></footer>
+    </section>
+
+    <section class="page slide dark closing" aria-labelledby="titre-12">
+      <p class="kicker">Retour d’expérience · Objectif professionnel</p>
+      <h2 id="titre-12">Mesurer le système, <span class="accent">du GPU à l’API.</span></h2>
+      <p class="closing-copy">La rédaction m’a aidé à relier chaque choix à sa preuve et à décrire les limites du prototype. Je veux approfondir cette démarche d’ingénierie sur des charges HPC et GPU.</p>
+      <div class="closing-links">
+        <a href="https://clement-palezis.dev/">Portfolio ↗</a>
+        <a href="https://github.com/Nhkp/InferenceLab">InferenceLab ↗</a>
+        <a href="https://github.com/Nhkp/medical-triage-agent">Code Medical Triage Agent ↗</a>
+        <a href="https://github.com/Nhkp/ai-engineer-portfolio/blob/main/Rapport_conduite_projet_Medical_Triage_Agent.pdf">Rapport de conduite de projet ↗</a>
+      </div>
+      <footer><span>Discussion</span><span>12 / 12</span></footer>
+    </section>
+  </main>
+
+  <nav class="nav-help" aria-label="Navigation du diaporama" hidden>
+    <button type="button" id="precedente" aria-label="Diapositive précédente">←</button>
+    <output id="position" aria-live="polite"></output>
+    <button type="button" id="suivante" aria-label="Diapositive suivante">→</button>
+  </nav>
+  <script>
+    const slides = Array.from(document.querySelectorAll(".slide"));
+    const previous = document.querySelector("#precedente");
+    const next = document.querySelector("#suivante");
+    const position = document.querySelector("#position");
+
+    let index = 0;
+
+    function goTo(requested) {
+      if (requested < 0 || requested >= slides.length) return;
+      slides[index].classList.remove("current");
+      index = requested;
+      slides[index].classList.add("current");
+      position.textContent = `${index + 1} / ${slides.length}`;
+      previous.disabled = index === 0;
+      next.disabled = index === slides.length - 1;
+      window.scrollTo(0, 0);
+    }
+
+    previous.addEventListener("click", () => goTo(index - 1));
+    next.addEventListener("click", () => goTo(index + 1));
+    document.addEventListener("keydown", event => {
+      if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+      const direction = { ArrowRight: 1, ArrowLeft: -1, PageDown: 1, PageUp: -1 }[event.key];
+      if (direction === undefined && event.key !== "Home" && event.key !== "End") return;
+      event.preventDefault();
+      if (event.key === "Home") goTo(0);
+      else if (event.key === "End") goTo(slides.length - 1);
+      else goTo(index + direction);
+    });
+
+    goTo(0);
+    document.body.classList.add("presenting");
+    document.querySelector(".nav-help").hidden = false;
+  </script>
+</body>
+</html>
